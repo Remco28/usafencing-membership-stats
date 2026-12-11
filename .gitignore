@@ -20,3 +20,9 @@ web/dist/
 # OS / Editor
 .DS_Store
 *.swp
+
+# Agent Office (machine-local, never committed)
+AGENTS.md
+CLAUDE.md
+.agents/
+.claude/
